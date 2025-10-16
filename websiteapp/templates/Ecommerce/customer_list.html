@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title> Customer </title>
+    <meta name="viewport" content="Width=Device-Width, Initial-Scale=1.0" />
+
+</head>
+</body>
+    <h1> Customer List1</h1>
+        <ul>
+{% for Customer in Customers %}
+        <li>
+            <a href="url 'customer_product' customer.pk">
+               {{customer.first_name}}{{customer.last_name}}{{customer.email}}
+            </a>         
+        </li>
+{% endfor %}
+        </ul>
+    
+</body>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Product List</title>
+    <meta name="viewport" content="Width=Device-Width, initial-scale=1.0">
+
+</head>
+<body>
+    <h1>Product</h1>
+    <ul>
+{% for Product in Products %}
+    <li>
+        <h1>{{Product.name}}<h1/>
+        <p>{{product.description}}</p>
+        <p>Price: {{Product.price}}</p>
+        <img src="{{product.image.url}}" alt="{{Product.name}}">
+        <p>Available: {{product.available|yesno:"Yes,No"}} </p>
+    </li>
+{% endfor %}    
+    </ul>
+</body>
+<html/>
+
+
+
+
